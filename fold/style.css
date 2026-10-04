@@ -1,0 +1,201 @@
+html,
+body {
+width: 100%;
+height: 100%;
+overflow: hidden;
+}
+div {
+float: left;
+width: 50px;
+height: 50px;
+}
+
+#pattern {
+position: absolute;
+top: 50%;
+left: 50%;
+}
+
+.pattern1 {
+box-shadow: 
+    inset -2px -2px 0 0 #000,
+    inset -8px -8px 0 0 #fff,
+    inset -12px -12px 0 0 #000,
+    inset -18px -18px 0 0 #fff,
+    inset -22px -22px 0 0 #000,
+    inset -28px -28px 0 0 #fff,
+    inset -32px -32px 0 0 #000,
+    inset -38px -38px 0 0 #fff,
+    inset -42px -42px 0 0 #000,
+    inset -48px -48px 0 0 #fff,
+    inset -52px -52px 0 0 #000;
+}
+
+.pattern2 {
+box-shadow: 
+    inset 2px -2px 0 0 #000,
+    inset 8px -8px 0 0 #fff,
+    inset 12px -12px 0 0 #000,
+    inset 18px -18px 0 0 #fff,
+    inset 22px -22px 0 0 #000,
+    inset 28px -28px 0 0 #fff,
+    inset 32px -32px 0 0 #000,
+    inset 38px -38px 0 0 #fff,
+    inset 42px -42px 0 0 #000,
+    inset 48px -48px 0 0 #fff,
+    inset 52px -52px 0 0 #000;
+}
+
+.pattern3 {
+box-shadow: 
+    inset -2px 2px 0 0 #000,
+    inset -8px 8px 0 0 #fff,
+    inset -12px 12px 0 0 #000,
+    inset -18px 18px 0 0 #fff,
+    inset -22px 22px 0 0 #000,
+    inset -28px 28px 0 0 #fff,
+    inset -32px 32px 0 0 #000,
+    inset -38px 38px 0 0 #fff,
+    inset -42px 42px 0 0 #000,
+    inset -48px 48px 0 0 #fff,
+    inset -52px 52px 0 0 #000;
+}
+
+.pattern4 {
+box-shadow: 
+    inset 2px 2px 0 0 #000,
+    inset 8px 8px 0 0 #fff,
+    inset 12px 12px 0 0 #000,
+    inset 18px 18px 0 0 #fff,
+    inset 22px 22px 0 0 #000,
+    inset 28px 28px 0 0 #fff,
+    inset 32px 32px 0 0 #000,
+    inset 38px 38px 0 0 #fff,
+    inset 42px 42px 0 0 #000,
+    inset 48px 48px 0 0 #fff,
+    inset 52px 52px 0 0 #000;
+}
+
+.pattern5 {
+box-shadow:
+    inset 2px 0 0 0 #000,
+    inset 8px 0 0 0 #fff,
+    inset 12px 0 0 0 #000,
+    inset 18px 0 0 0 #fff,
+    inset 22px 0 0 0 #000,
+    inset 28px 0 0 0 #fff,
+    inset 32px 0 0 0 #000,
+    inset 38px 0 0 0 #fff,
+    inset 42px 0 0 0 #000,
+    inset 48px 0 0 0 #fff,
+    inset 50px 0 0 0 #000;
+}
+
+.pattern6 {
+box-shadow:
+    inset 0 2px 0 0 #000,
+    inset 0 8px 0 0 #fff,
+    inset 0 12px 0 0 #000,
+    inset 0 18px 0 0 #fff,
+    inset 0 22px 0 0 #000,
+    inset 0 28px 0 0 #fff,
+    inset 0 32px 0 0 #000,
+    inset 0 38px 0 0 #fff,
+    inset 0 42px 0 0 #000,
+    inset 0 48px 0 0 #fff,
+    inset 0 50px 0 0 #000;
+}
+
+.pattern7 {
+background: 
+    linear-gradient(45deg, 
+    #000 0%,
+    #000 2%,
+    #fff 2%,
+    #fff 8%,
+    #000 8%,
+    #000 12%,
+    #fff 12%,
+    #fff 18%,
+    #000 18%,
+    #000 22%,
+    #fff 22%,
+    #fff 28%,
+    #000 28%,
+    #000 32%,
+    #fff 32%,
+    #fff 38%,
+    #000 38%,
+    #000 42%,
+    #fff 42%,
+    #fff 48%,
+    #000 48%,
+    #000 52%,
+    #fff 52%,
+    #fff 58%,
+    #000 58%,
+    #000 62%,
+    #fff 62%,
+    #fff 68%,
+    #000 68%,
+    #000 72%,
+    #fff 72%,
+    #fff 78%,
+    #000 78%,
+    #000 82%,
+    #fff 82%,
+    #fff 88%,
+    #000 88%,
+    #000 92%,
+    #fff 92%,
+    #fff 98%,
+    #000 98%
+    );
+}
+
+.pattern8 {
+background: 
+    linear-gradient(135deg, 
+    #000 0%,
+    #000 2%,
+    #fff 2%,
+    #fff 8%,
+    #000 8%,
+    #000 12%,
+    #fff 12%,
+    #fff 18%,
+    #000 18%,
+    #000 22%,
+    #fff 22%,
+    #fff 28%,
+    #000 28%,
+    #000 32%,
+    #fff 32%,
+    #fff 38%,
+    #000 38%,
+    #000 42%,
+    #fff 42%,
+    #fff 48%,
+    #000 48%,
+    #000 52%,
+    #fff 52%,
+    #fff 58%,
+    #000 58%,
+    #000 62%,
+    #fff 62%,
+    #fff 68%,
+    #000 68%,
+    #000 72%,
+    #fff 72%,
+    #fff 78%,
+    #000 78%,
+    #000 82%,
+    #fff 82%,
+    #fff 88%,
+    #000 88%,
+    #000 92%,
+    #fff 92%,
+    #fff 98%,
+    #000 98%
+    );
+}
