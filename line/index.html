@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>where does it lead?</title>
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+    html, body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    #shader {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100vh;
+    }
+
+    #shader canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    .overlay-line {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 100%;
+        border: none;
+        border-top: 4px solid #ffae00;
+        transform: translateY(-50%);
+        z-index: 10;
+        pointer-events: none;
+    }
+    </style>
+</head>
+<body>
+    <div id="shader">
+        <hr class="overlay-line">
+    </div>
+</body>
+</html>
