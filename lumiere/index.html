@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            background-color: #000000;
+            color: #8A0000;
+            font-family: "VT323", monospace;
+            overflow-x: hidden;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            min-height: 100vh;
+            padding: 6vh 2rem;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            animation: vhs-flicker 0.14s infinite alternate;
+        }
+
+        p {
+            font-size: clamp(1.35rem, 3.2vw, 1.85rem);
+            letter-spacing: 0.08em;
+            line-height: 1.5;
+            text-shadow:
+            -1.5px 0 0 rgba(255, 0, 50, 0.75),
+            1.5px 0 0 rgba(17, 153, 153, 0.45);
+        }
+
+        img {
+            height: 55vh;
+            max-height: 620px;
+            width: auto;
+            max-width: 85vw;
+            object-fit: contain;
+            display: block;
+            filter:
+                drop-shadow(-1.5px 0 0 rgba(255, 0, 50, 0.35))
+                drop-shadow(1.5px 0 0 rgba(0, 255, 255, 0.25));
+        }
+
+        .vhs-overlay {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 10;
+            overflow: hidden;
+        }
+
+        #vhs-noise {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.06;
+            mix-blend-mode: screen;
+        }
+
+        .vhs-scanlines {
+            position: absolute;
+            inset: 0;
+            background-image: repeating-linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0.05) 0px,
+                rgba(255, 255, 255, 0.05) 1px,
+                rgba(255, 255, 255, 0.00) 1px,
+                rgba(255, 255, 255, 0.00) 2px
+            );
+            opacity: 0.65;
+        }
+
+        @keyframes vhs-track-roll {
+            0% {
+            transform: translateY(-120%);
+            opacity: 0;
+            }
+            12% {
+                opacity: 1;
+            }
+            55% {
+                transform: translateY(115vh);
+                opacity: 0.9;
+            }
+            60%, 100% {
+                transform: translateY(115vh);
+                opacity: 0;
+            }
+        }
+
+        @keyframes vhs-flicker {
+            0% { opacity: 0.97; }
+            50% { opacity: 1; }
+            100% { opacity: 0.955; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <p>By the hands above is fate ordained, yet eternity remaineth unbestowed. May those deemed worthy pass beyond the final hour, whilst the unworthy perish beneath the weight of ages.</p>
+        <img src="/images/THE_HANDS_ABOVE_._PEERING_EYES.png" alt="THE_HANDS_ABOVE_._PEERING_EYES">
+        <p>Where eight new eyes shall open, the veil of ages shall thin, and truths long buried shall behold the light anew.</p>
+        <!-- Untouched by mortal form, they are exalted above us. Yet life resides in all things, even those thought void of it. -->
+    </main>
+
+    <div class="vhs-overlay" aria-hidden="true">
+        <canvas id="vhs-noise"></canvas>
+        <div class="vhs-scanlines"></div>
+    </div>
+
+    <script src="/lumiere/script.js"></script>
+</body>
+</html>
+
