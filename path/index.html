@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>open</title>
+    <style>
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+
+        html, body {
+        width: 100vw;
+        height: 100vh;
+        margin: 0;
+        padding: 0;
+        background-color: #000000;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        user-select: none;
+        -webkit-user-select: none;
+        }
+
+        @keyframes hoverFloat {
+        0%, 100% {
+            transform: translateY(-10px);
+        }
+        50% {
+            transform: translateY(10px);
+        }
+        }
+
+        .soul-hover {
+        max-width: 240px;
+        width: auto;
+        height: auto;
+        display: block;
+        image-rendering: pixelated;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-user-drag: none;
+        animation: hoverFloat 3.5s ease-in-out infinite;
+        }
+        </style>
+    </head>
+    <body>
+        <img src="/images/renn.png" alt="renn" draggable="false" class="soul-hover"/>
+
+        <script>
+            document.addEventListener('keydown', (event) => {
+            if (
+                event.key === 'F12' ||
+                (event.ctrlKey && event.shiftKey && (event.key === 'I' || event.key === 'J')) ||
+                (event.ctrlKey && event.key === 'u')
+            ) {
+                event.preventDefault();
+            }
+            });
+        </script>
+    </body>
+</html>
